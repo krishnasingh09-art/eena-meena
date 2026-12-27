@@ -1,0 +1,27 @@
+# Eena Meena (eenameena.com)
+> Indian women's fashion jewellery boutique offering handcrafted Kundan, Temple, American Diamond, Oxidised, and hallmarked 92.5 Silver jewellery, embroidered potlis, and fine fragrances.
+
+## Highlights
+- Free insured shipping on all orders above ₹499 across India.
+- 15-day easy returns & exchanges on unused items.
+- Automatic combo offer: Buy 3 select items @ ₹1,199.
+- Coupons: WELCOME10 (10% off), EENA100 (₹100 off above ₹999).
+
+## Key Categories
+- Necklaces: /category/necklaces
+- Earrings: /category/earrings
+- Bangles: /category/bangles
+- Rings: /category/rings
+- Jewellery Sets: /category/jewellery-sets
+- Accessories: /category/accessories
+- Bags & Potlis: /category/bags
+- Perfumes: /category/perfumes
+- 92.5 Silver: /category/silver-925
+- Wedding Store: /category/wedding
+
+## Policies & Contact
+- Shipping Policy: /shipping-policy
+- Return Policy: /return-policy
+- Privacy Policy: /privacy-policy
+- Terms: /terms
+- Contact & Stores: /contact
